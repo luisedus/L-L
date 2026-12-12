@@ -1,0 +1,131 @@
+{
+  "products": [
+    {
+      "id": "01",
+      "nombre": "Playera Essential",
+      "categoria": "Playeras",
+      "precio": 349,
+      "precio_anterior": 449,
+      "tallas": ["CH", "M", "G", "XG"],
+      "colores": ["Negro"],
+      "imagenes": ["/demo/ll-playera-essential.svg"],
+      "descripcion": "Diseñada para acompañar tu movimiento. Tejido suave, ajuste cómodo y detalles que hacen la diferencia, dentro y fuera del entrenamiento.",
+      "disponible": true,
+      "destacado": true
+    },
+    {
+      "id": "02",
+      "nombre": "Leggings Sculpt",
+      "categoria": "Leggings",
+      "precio": 599,
+      "precio_anterior": 0,
+      "tallas": ["CH", "M", "G", "XG"],
+      "colores": ["Oliva"],
+      "imagenes": ["/demo/ll-leggings-sculpt.svg"],
+      "descripcion": "Diseñada para acompañar tu movimiento. Tejido suave, ajuste cómodo y detalles que hacen la diferencia, dentro y fuera del entrenamiento.",
+      "disponible": true,
+      "destacado": true
+    },
+    {
+      "id": "03",
+      "nombre": "Shorts Performance",
+      "categoria": "Shorts",
+      "precio": 399,
+      "precio_anterior": 0,
+      "tallas": ["CH", "M", "G", "XG"],
+      "colores": ["Negro"],
+      "imagenes": ["/demo/ll-shorts-performance.svg"],
+      "descripcion": "Diseñada para acompañar tu movimiento. Tejido suave, ajuste cómodo y detalles que hacen la diferencia, dentro y fuera del entrenamiento.",
+      "disponible": true,
+      "destacado": true
+    },
+    {
+      "id": "04",
+      "nombre": "Hoodie Everyday",
+      "categoria": "Sudaderas",
+      "precio": 749,
+      "precio_anterior": 899,
+      "tallas": ["CH", "M", "G", "XG"],
+      "colores": ["Marfil"],
+      "imagenes": ["/demo/ll-hoodie-everyday.svg"],
+      "descripcion": "Diseñada para acompañar tu movimiento. Tejido suave, ajuste cómodo y detalles que hacen la diferencia, dentro y fuera del entrenamiento.",
+      "disponible": true,
+      "destacado": true
+    },
+    {
+      "id": "05",
+      "nombre": "Top Active",
+      "categoria": "Tops",
+      "precio": 399,
+      "precio_anterior": 0,
+      "tallas": ["CH", "M", "G", "XG"],
+      "colores": ["Carbón"],
+      "imagenes": ["/demo/ll-top-active.svg"],
+      "descripcion": "Diseñada para acompañar tu movimiento. Tejido suave, ajuste cómodo y detalles que hacen la diferencia, dentro y fuera del entrenamiento.",
+      "disponible": true,
+      "destacado": false
+    },
+    {
+      "id": "06",
+      "nombre": "Playera Motion",
+      "categoria": "Playeras",
+      "precio": 349,
+      "precio_anterior": 0,
+      "tallas": ["CH", "M", "G", "XG"],
+      "colores": ["Oliva"],
+      "imagenes": ["/demo/ll-playera-motion.svg"],
+      "descripcion": "Diseñada para acompañar tu movimiento. Tejido suave, ajuste cómodo y detalles que hacen la diferencia, dentro y fuera del entrenamiento.",
+      "disponible": true,
+      "destacado": false
+    },
+    {
+      "id": "07",
+      "nombre": "Gorra Core",
+      "categoria": "Accesorios",
+      "precio": 249,
+      "precio_anterior": 0,
+      "tallas": ["Única"],
+      "colores": ["Negro"],
+      "imagenes": ["/demo/ll-gorra-core.svg"],
+      "descripcion": "Diseñada para acompañar tu movimiento. Tejido suave, ajuste cómodo y detalles que hacen la diferencia, dentro y fuera del entrenamiento.",
+      "disponible": true,
+      "destacado": false
+    },
+    {
+      "id": "08",
+      "nombre": "Jogger Studio",
+      "categoria": "Pants",
+      "precio": 649,
+      "precio_anterior": 0,
+      "tallas": ["CH", "M", "G", "XG"],
+      "colores": ["Negro"],
+      "imagenes": ["/demo/ll-jogger-studio.svg"],
+      "descripcion": "Diseñada para acompañar tu movimiento. Tejido suave, ajuste cómodo y detalles que hacen la diferencia, dentro y fuera del entrenamiento.",
+      "disponible": false,
+      "destacado": false
+    }
+  ],
+  "banners": [
+    {
+      "imagen": "/demo/ll-hero-1.svg",
+      "titulo": "HECHO PARA\nTU SIGUIENTE NIVEL.",
+      "subtitulo": "Diseños propios. Actitud sin límites.\nRopa que se mueve contigo.",
+      "texto_boton": "Explorar colección",
+      "categoria_destino": "Todas"
+    },
+    {
+      "imagen": "/demo/ll-hero-2.svg",
+      "titulo": "ENCUENTRA\nTU EQUILIBRIO.",
+      "subtitulo": "Comodidad y carácter en cada movimiento.",
+      "texto_boton": "Ver leggings",
+      "categoria_destino": "Leggings"
+    },
+    {
+      "imagen": "/demo/ll-hero-3.svg",
+      "titulo": "TU RITMO.\nTUS REGLAS.",
+      "subtitulo": "Esenciales para entrenar y para todos los días.",
+      "texto_boton": "Ver playeras",
+      "categoria_destino": "Playeras"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="42%" r="65%">
+      <stop offset="0" stop-color="#f1f0ec"/><stop offset="1" stop-color="#e3e2de"/>
+    </radialGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset=".55" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <ellipse cx="400" cy="905" rx="250" ry="22" fill="#000" opacity=".08"/>
+  <g fill="#efece4"><path d="M330 150 Q400 90 470 150 L560 200 L690 330 L620 430 L560 380 L560 860 L240 860 L240 380 L180 430 L110 330 L240 200 Z"/><path d="M335 155 Q400 260 465 155" fill="#000" opacity=".12"/><rect x="310" y="600" width="180" height="110" rx="14" fill="#000" opacity=".08"/></g>
+  <g fill="url(#s)"><path d="M330 150 Q400 90 470 150 L560 200 L690 330 L620 430 L560 380 L560 860 L240 860 L240 380 L180 430 L110 330 L240 200 Z"/><path d="M335 155 Q400 260 465 155" fill="#000" opacity=".12"/><rect x="310" y="600" width="180" height="110" rx="14" fill="#000" opacity=".08"/></g>
+  <text x="400" y="965" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#9b9a95">L&amp;L · FOTO DE EJEMPLO</text>
+</svg>

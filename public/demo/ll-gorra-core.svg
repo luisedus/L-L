@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="42%" r="65%">
+      <stop offset="0" stop-color="#f1f0ec"/><stop offset="1" stop-color="#e3e2de"/>
+    </radialGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset=".55" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <ellipse cx="400" cy="905" rx="250" ry="22" fill="#000" opacity=".08"/>
+  <g fill="#1f1f1d"><path d="M220 560 Q220 330 400 320 Q580 330 580 560 Z"/><path d="M380 560 L690 560 Q700 640 560 640 L380 620 Z"/><circle cx="400" cy="318" r="14"/></g>
+  <g fill="url(#s)"><path d="M220 560 Q220 330 400 320 Q580 330 580 560 Z"/><path d="M380 560 L690 560 Q700 640 560 640 L380 620 Z"/><circle cx="400" cy="318" r="14"/></g>
+  <text x="400" y="965" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="6" fill="#9b9a95">L&amp;L · FOTO DE EJEMPLO</text>
+</svg>
